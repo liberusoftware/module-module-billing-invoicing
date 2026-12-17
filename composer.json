@@ -21,7 +21,7 @@
       "name": "module-billing-invoicing"
     }
   },
-  "version": "0.2.2",
+  "version": "0.2.3",
   "config": {
     "allow-plugins": {
       "pestphp/pest-plugin": true
